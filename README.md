@@ -2,7 +2,7 @@
 
 Practice for the PSIA 2026–2027 Music Memory contest, grades 2–5 (selections 1–16).
 
-**Open it:** https://worksheet-forge.github.io/musicmemory/
+**Open it:** https://worksheet-forge.github.io/music-memory-kit/
 
 ## What's in it
 
